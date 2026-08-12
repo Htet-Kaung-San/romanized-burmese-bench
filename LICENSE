@@ -1,7 +1,10 @@
-Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licensing
 
-This dataset and accompanying code are released under CC BY 4.0:
-https://creativecommons.org/licenses/by/4.0/
+Data (data/): Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International (CC BY-NC-SA 4.0), inherited from the myOCR source corpus.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
 
-You are free to share and adapt the material for any purpose, provided
-appropriate credit is given.
+Code (harness/): MIT License. Permission is hereby granted, free of charge,
+to any person obtaining a copy of this software and associated documentation
+files, to deal in the software without restriction, subject to the standard
+MIT conditions; THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

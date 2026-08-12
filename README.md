@@ -1,5 +1,5 @@
 ---
-license: cc-by-4.0
+license: cc-by-nc-sa-4.0
 language:
   - my
   - en
@@ -62,4 +62,4 @@ provenance in `summary.json`. See `harness/PROMPTS.md` for all prompts verbatim.
 
 ## License and citation
 
-CC BY 4.0. Citation entry to be added upon publication.
+Data: CC BY-NC-SA 4.0 (inherited from the myOCR source corpus). Harness code: MIT. Citation entry to be added upon publication.

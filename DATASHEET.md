@@ -36,4 +36,4 @@ Myanglish spelling variation (lexicon-bounded vocabulary), and not suitable
 for training conversational systems (short, phrasebook-register sentences).
 
 ## Distribution and maintenance
-CC BY 4.0. Errata and versioned updates via the release repository.
+Data: CC BY-NC-SA 4.0, inherited from the myOCR source corpus (CC BY-NC-SA 4.0); harness code: MIT. Errata and versioned updates via the release repository.
